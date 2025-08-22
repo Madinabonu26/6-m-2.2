@@ -1,0 +1,140 @@
+<!DOCTYPE html>
+<html lang="uz">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Burger Setlar</title>
+  <script src="https://cdn.jsdelivr.net/npm/@tailwindcss/browser@4"></script>
+  <style type="text/tailwindcss">
+    @theme {
+      --color-clifford: #da373d;
+    }
+  </style>
+
+</head>
+<body class="m-0 p-0 box-border bg-gray-50">
+
+
+  <header class="max-w-[1024px] mx-auto px-6 sm:px-4 mt-4">
+    <nav class="w-full flex items-center justify-between">
+      <div class="flex items-center gap-2">
+        <img src="Link → main_logo.svg.png" alt="logo" class="hidden sm:block w-[100px]">
+        <div class="flex justify-center items-center w-[256px] h-[36px] bg-[#FC004A] rounded-xl text-white text-sm gap-2 px-2">
+          <p>Manzilingizni kiriting</p>
+        </div>
+      </div>
+      <ul class="hidden sm:flex gap-4">
+        <li>Biz haqimizda</li>
+        <li>Menu</li>
+        <li>Aksiya</li>
+        <li>Filiallar</li>
+        <li>Aloqa</li>
+      </ul>
+    </nav>
+
+    <img src="lelailes2.png" alt="">
+   
+  </header>
+
+  <section class="max-w-[1024px] mx-auto mt-8 px-4">
+    <h2 class="text-2xl font-bold mb-6"> Setlar</h2>
+    <div class="flex flex-wrap justify-center gap-4">
+
+
+      <div class="w-[235px] h-[391px] rounded-xl shadow-md p-2">
+        <img src="les1.png" alt="" class="w-full rounded-t-xl">
+        <h3 class="font-bold text-lg mt-4 mb-2 ml-3">Qiyqiriq set</h3>
+        <p class="text-[#FC004A] font-medium text-lg ml-3">45 000 so'm</p>
+        <button onclick="buySet('Qiyqiriq set')" class="ml-3 mt-2 px-3 py-2 bg-[#FC004A] text-white rounded-lg">Zakaz qilish</button>
+      </div>
+
+      <div class="w-[235px] h-[391px] rounded-xl shadow-md p-2">
+        <img src="les2.png" alt="" class="w-full rounded-t-xl">
+        <h3 class="font-bold text-lg mt-4 mb-2 ml-3">Snek set</h3>
+        <p class="text-[#FC004A] font-medium text-lg ml-3">79 000 so'm</p>
+        <button onclick="buySet('Snek set')" class="ml-3 mt-2 px-3 py-2 bg-[#FC004A] text-white rounded-lg">Zakaz qilish</button>
+      </div>
+
+      <div class="w-[235px] h-[391px] rounded-xl shadow-md p-2">
+        <img src="les3.png" alt="" class="w-full rounded-t-xl">
+        <h3 class="font-bold text-lg mt-4 mb-2 ml-3">Klassik set</h3>
+        <p class="text-[#FC004A] font-medium text-lg ml-3">34 000 so'm</p>
+        <button onclick="buySet('Klassik set')" class="ml-3 mt-2 px-3 py-2 bg-[#FC004A] text-white rounded-lg">Zakaz qilish</button>
+      </div>
+
+      <div class="w-[235px] h-[391px] rounded-xl shadow-md p-2">
+        <img src="les4.png" alt="" class="w-full rounded-t-xl">
+        <h3 class="font-bold text-lg mt-4 mb-2 ml-3">Burger set</h3>
+        <p class="text-[#FC004A] font-medium text-lg ml-3">55 000 so'm</p>
+        <button onclick="buySet('Burger set')" class="ml-3 mt-2 px-3 py-2 bg-[#FC004A] text-white rounded-lg">Zakaz qilish</button>
+      </div>
+
+      <div class="w-[235px] h-[391px] rounded-xl shadow-md p-2">
+        <img src="les5.png" alt="" class="w-full rounded-t-xl">
+        <h3 class="font-bold text-lg mt-4 mb-2 ml-3">Mini set</h3>
+        <p class="text-[#FC004A] font-medium text-lg ml-3">29 000 so'm</p>
+        <button onclick="buySet('Mini set')" class="ml-3 mt-2 px-3 py-2 bg-[#FC004A] text-white rounded-lg">Zakaz qilish</button>
+      </div>
+
+      <div class="w-[235px] h-[391px] rounded-xl shadow-md p-2">
+        <img src="les6.png" alt="" class="w-full rounded-t-xl">
+        <h3 class="font-bold text-lg mt-4 mb-2 ml-3">Maxi set</h3>
+        <p class="text-[#FC004A] font-medium text-lg ml-3">99 000 so'm</p>
+        <button onclick="buySet('Maxi set')" class="ml-3 mt-2 px-3 py-2 bg-[#FC004A] text-white rounded-lg">Zakaz qilish</button>
+      </div>
+
+      <div class="w-[235px] h-[391px] rounded-xl shadow-md p-2">
+        <img src="les7.png" alt="" class="w-full rounded-t-xl">
+        <h3 class="font-bold text-lg mt-4 mb-2 ml-3">Family set</h3>
+        <p class="text-[#FC004A] font-medium text-lg ml-3">150 000 so'm</p>
+        <button onclick="buySet('Family set')" class="ml-3 mt-2 px-3 py-2 bg-[#FC004A] text-white rounded-lg">Zakaz qilish</button>
+      </div>
+
+      <div class="w-[235px] h-[391px] rounded-xl shadow-md p-2">
+        <img src="les8.png" alt="" class="w-full rounded-t-xl">
+        <h3 class="font-bold text-lg mt-4 mb-2 ml-3">Cheese set</h3>
+        <p class="text-[#FC004A] font-medium text-lg ml-3">65 000 so'm</p>
+        <button onclick="buySet('Cheese set')" class="ml-3 mt-2 px-3 py-2 bg-[#FC004A] text-white rounded-lg">Zakaz qilish</button>
+      </div>
+
+      <div class="w-[235px] h-[391px] rounded-xl shadow-md p-2">
+        <img src="les9.png" alt="" class="w-full rounded-t-xl">
+        <h3 class="font-bold text-lg mt-4 mb-2 ml-3">Double set</h3>
+        <p class="text-[#FC004A] font-medium text-lg ml-3">120 000 so'm</p>
+        <button onclick="buySet('Double set')" class="ml-3 mt-2 px-3 py-2 bg-[#FC004A] text-white rounded-lg">Zakaz qilish</button>
+      </div>
+
+      <div class="w-[235px] h-[391px] rounded-xl shadow-md p-2">
+        <img src="les10.png" alt="" class="w-full rounded-t-xl">
+        <h3 class="font-bold text-lg mt-4 mb-2 ml-3">Premium set</h3>
+        <p class="text-[#FC004A] font-medium text-lg ml-3">200 000 so'm</p>
+        <button onclick="buySet('Premium set')" class="ml-3 mt-2 px-3 py-2 bg-[#FC004A] text-white rounded-lg">Zakaz qilish</button>
+      </div>
+
+      <div class="w-[235px] h-[391px] rounded-xl shadow-md p-2">
+        <img src="les11.png" alt="" class="w-full rounded-t-xl">
+        <h3 class="font-bold text-lg mt-4 mb-2 ml-3">Student set</h3>
+        <p class="text-[#FC004A] font-medium text-lg ml-3">25 000 so'm</p>
+        <button onclick="buySet('Student set')" class="ml-3 mt-2 px-3 py-2 bg-[#FC004A] text-white rounded-lg">Zakaz qilish</button>
+      </div>
+
+      <div class="w-[235px] h-[391px] rounded-xl shadow-md p-2">
+        <img src="les12.png" alt="" class="w-full rounded-t-xl">
+        <h3 class="font-bold text-lg mt-4 mb-2 ml-3">Mix set</h3>
+        <p class="text-[#FC004A] font-medium text-lg ml-3">85 000 so'm</p>
+        <button onclick="buySet('Mix set')" class="ml-3 mt-2 px-3 py-2 bg-[#FC004A] text-white rounded-lg">Zakaz qilish</button>
+      </div>
+
+    </div>
+  </section>
+
+
+  <footer class="max-w-[1024px] mx-auto flex justify-between items-center mt-20 px-6 py-6 border-t">
+    <h4 class="text-gray-600">© 2024 Barcha huquqlar himoyalangan</h4>
+    <img src="Link → main_logo.svg.png" alt="logo" class="w-[100px]">
+  </footer>
+
+  <script src="script.js"></script>
+</body>
+</html>
+
